@@ -9,3 +9,7 @@ Open `RPGProject/RPGProject.uproject` in the Unreal Engine version specified by 
 ## Project files
 
 The actual source files, configuration, and included assets are stored in this repository. Original documentation is retained under `docs/Source-README.md` when supplied. Original license and copyright notices remain with the source.
+
+## Local editor entry point
+
+Open `RPGProject/RPGProject.uproject` in Unreal Engine 4.24. Open `Content/ThirdPersonBP/Maps/ThirdPersonExampleMap.umap` and use Play to test the included Blueprint game. The descriptor previously listed an absent native module. No included map or asset references that module, so the descriptor now opens as a Blueprint project. This is a source/configuration check; editor execution and packaging have not been tested.
